@@ -1,0 +1,6 @@
+{
+  "name": "Giáp Iron Man: Mô hình 3D & Lịch sử",
+  "description": "Hệ thống hiển thị mô hình 3D tương tác giáp Iron Man, giả lập lò phản ứng ARC, và tra cứu lịch sử công nghệ bộ giáp tích hợp trợ lý AI J.A.R.V.I.S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
